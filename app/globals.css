@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-background: #ffffff;
+  --color-foreground: #1a2f23;
+  --color-brand-green: #1a2f23;
+  --color-brand-ochre: #d4a017;
+  --color-brand-sage: #e9efec;
+  --color-brand-linen: #f7f3ed;
+
+  /* Typography */
+  --font-display: var(--font-cormorant);
+  --font-body: var(--font-montserrat);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a2f23;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display), serif;
+}
+
+.italic-accent {
+  font-family: var(--font-display), serif;
+  font-style: italic;
+  color: var(--color-brand-ochre);
+}
+
+/* 3D Core Utilities */
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.perspective-2000 {
+  perspective: 2000px;
+}
+
+.rotate-y-0 {
+  transform: rotateY(0deg);
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.-rotate-y-180 {
+  transform: rotateY(-180deg);
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
